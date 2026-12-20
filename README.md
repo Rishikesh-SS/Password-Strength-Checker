@@ -42,8 +42,9 @@ The program provides feedback based on the score and allows users to create anot
 3. Open a terminal in the project directory.
 4. Run the following command:
 
-'''bash
+```bash
 python password_checker.py
+```
 
 
 ## Limitations
